@@ -1,6 +1,6 @@
 Successfully Built on the Following Devices:
 
-LG K20 smartphone success
+LG K10 smartphone success
 
 LG Tribute smartphone success
 
