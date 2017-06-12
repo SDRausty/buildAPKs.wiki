@@ -1,3 +1,3 @@
 Chinese Checkers
 
-https://forums.craigslist.org/?ID=281849832
+https://github.com/sdrausty/buildAPKs/tree/master/sourcesOfAPKsBuiltOnDevices/ChineseCheckers
