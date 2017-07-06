@@ -7,7 +7,12 @@ LG K10 smartphone success
 
 LG Tribute smartphone success
 
+S7 smartphone success
+
+PixelC tablet success
+
 ZTE smartphone success
+
 
 
 Please add your accomplishments and device make, model and type.
