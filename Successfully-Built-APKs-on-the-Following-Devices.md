@@ -15,4 +15,4 @@ ZTE smartphone success
 
 
 
-Please add your accomplishments and device make, model and type.
+Please add your accomplishments including device make, model and type.
