@@ -1,7 +1,7 @@
 
 https://github.com/sdrausty/buildAPKs/tree/master/sourcesOfAPKsBuiltOnDevices
 
-Successfully Built on the Following Devices:
+Successfully Built APKs on the Following Devices:
 
 LG K10 smartphone success
 
