@@ -7,9 +7,9 @@ LG K10 smartphone success
 
 LG Tribute smartphone success
 
-S7 smartphone success
-
 Pixel C tablet success
+
+S7 smartphone success
 
 ZTE smartphone success
 
