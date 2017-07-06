@@ -9,7 +9,7 @@ LG Tribute smartphone success
 
 S7 smartphone success
 
-PixelC tablet success
+Pixel C tablet success
 
 ZTE smartphone success
 
